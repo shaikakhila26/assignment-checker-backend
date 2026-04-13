@@ -1,9 +1,0 @@
-{
-    "threshold": 0.3,
-    "label_mapping": {
-        "0": "correct",
-        "1": "incorrect"
-    },
-    "input_format": "Question + Reference vs Student",
-    "model_name": "cross-encoder/nli-deberta-v3-base"
-}
