@@ -8,11 +8,12 @@ from itertools import combinations
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 from sentence_transformers import SentenceTransformer
+from app.services.model_loader import load_model
 
 
 base_dir = os.path.dirname(os.path.dirname(os.path.dirname(__file__)))
 model_path = os.path.join(base_dir, "saved_model", "full_pipeline.pkl")
-pipeline = joblib.load(model_path)
+pipeline = load_model()
 
 ml_model = pipeline["model"]
 sbert_model_name = pipeline["sbert_model"]

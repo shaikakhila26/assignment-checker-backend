@@ -9,3 +9,6 @@ python-jose
 sentence-transformers
 torch
 numpy
+joblib 
+scikit-learn
+requests
