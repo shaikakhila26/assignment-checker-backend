@@ -1,0 +1,6 @@
+ 'What is machine learning?',
+'Machine learning is a field of artificial intelligence where systems learn patterns from data and make predictions or decisions.',
+'Machine learning allows computers to learn from data and make predictions.'
+'What is Python?',
+'Python is a high-level programming language known for its simple syntax and readability.',
+'Python is a high-level language that is easy to read and write.'
